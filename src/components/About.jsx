@@ -68,7 +68,7 @@ export default function About() {
             <span className="text-white font-semibold">
               Chinonso Faithful Chinatuka
             </span>{" "}
-            — a frontend developer passionate about creating AI-enhanced
+            a frontend developer passionate about creating AI-enhanced
             applications that solve real problems. I'm currently studying
             Information Technology at the{" "}
             <span className="text-blue-500">
@@ -82,8 +82,8 @@ export default function About() {
             className="reveal delay-100 text-gray-400 text-base leading-relaxed"
           >
             I specialise in building interactive, user-friendly web solutions
-            with measurable impact — managing full project lifecycles from
-            design and architecture through to deployment and iteration.
+            with measurable impact, managing full project lifecycles from design
+            and architecture through to deployment and iteration.
           </p>
 
           {/* Strengths */}
