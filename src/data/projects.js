@@ -7,7 +7,7 @@ const projects = [
     description:
       "A web-based AI tutor that explains topics in a structured, human-readable way. Enforces a 4-step teaching method: definition, simple explanation, real-life example, and key points. Maintains full conversational context for follow-up questions with persistent chat sessions.",
     tags: ["React", "Node.js", "GPT-4o-mini", "Fullstack"],
-    live: "https://guideai-eight.vercel.app/",
+    live: "https://guideai-ai.vercel.app/",
     github: "https://github.com/chinatukachinonsofaithful/guideai",
   },
   {
