@@ -68,7 +68,7 @@ export default function About() {
             <span className="text-white font-semibold">
               Chinonso Faithful Chinatuka
             </span>{" "}
-            a frontend developer passionate about creating AI-enhanced
+            a frontend engineer passionate about creating AI-enhanced
             applications that solve real problems. I'm currently studying
             Information Technology at the{" "}
             <span className="text-blue-500">

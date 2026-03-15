@@ -31,7 +31,7 @@ export default function Hero() {
       <div className="flex-1 flex flex-col gap-5 text-center md:text-left">
         {/* Eyebrow */}
         <span className="animate-fade-up delay-100 text-blue-500 font-mono text-sm tracking-widest uppercase">
-          Frontend Developer
+          Frontend Engineer
         </span>
 
         {/* Name */}
