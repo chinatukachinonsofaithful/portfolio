@@ -4,9 +4,7 @@ A clean, mobile-first personal portfolio built with React 18, Tailwind CSS v4, a
 
 ## 🚀 Live Demo
 
-[View Portfolio](https://chinonsofaithfulchinatuka.vercel.app/) ← replace with your actual Vercel URL
-
----
+[View Portfolio](https://chinonsofaithfulchinatuka.vercel.app/)
 
 ## 🛠️ Built With
 
